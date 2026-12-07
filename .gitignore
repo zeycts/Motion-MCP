@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+*.env
+*.env.*
+!.env.example
+*.local
+*.log
+secrets/
+.npmrc
+.npmrc.*
+*.pem
+*.key
+docs/reports/
